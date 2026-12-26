@@ -5,7 +5,7 @@ data.
 
 |---------+-----------------------------------------------|
 | source  | git:https://github.com/sharplispers/chipz.git |
-| commit  | 68fe457                                       |
+| commit  | 4e2d5f7                                       |
 | systems | chipz                                         |
 |---------+-----------------------------------------------|
   
